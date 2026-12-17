@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.5"
+  version: "0.11.0"
 
 package:
   name: fps-notebook
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-notebook/fps_notebook-${{ version }}.tar.gz
-    sha256: 12d7e93de19eccde6cc791bfc2c756d4cb4eee05073dec10460d586efd974ff1
+    sha256: f2b26da2e9a2646a941a6e71f20b61c2b34d4fdb805d0f6e0e6d3e0a59b1116f
 
 build:
   noarch: python
