@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.5"
+  version: "0.11.0"
 
 package:
   name: fps-notebook
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-notebook/fps_notebook-${{ version }}.tar.gz
-    sha256: 12d7e93de19eccde6cc791bfc2c756d4cb4eee05073dec10460d586efd974ff1
+    sha256: f2b26da2e9a2646a941a6e71f20b61c2b34d4fdb805d0f6e0e6d3e0a59b1116f
 
 build:
   noarch: python
@@ -26,11 +26,11 @@ requirements:
     - python >=${{ python_min }}
     - fastapi-core
     - fps
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - jupyverse-frontend >=0.1.0,<0.2.0
     - jupyverse-jupyterlab >=0.1.0,<0.2.0
-    - jupyverse-lab >=0.3.1,<0.4.0
+    - jupyverse-lab >=0.4.0,<0.5.0
     - jupyverse-notebook >=0.1.1,<0.2.0
     - notebook-frontend >=7.4.2,<8.0.0
     - structlog
